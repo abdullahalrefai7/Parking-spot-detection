@@ -75,23 +75,4 @@ Press `q` to exit the video window.
 - NumPy
 - Matplotlib
 
-## Future Improvements
 
-- Real-time CCTV integration.
-- Interactive parking dashboard.
-- Automatic parking space detection.
-- Improved classification accuracy.
-- Support for multiple parking cameras.
-- Smart parking system integration.
-
-## Author
-
-**Abdullah Alrefai**
-
-AI Student | Computer Vision & Artificial Intelligence
-
-[GitHub Profile](https://github.com/abdullahalrefai7)
-
----
-
-⭐ If you find this project useful, consider giving it a star.
